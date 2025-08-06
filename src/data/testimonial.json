@@ -1,0 +1,18 @@
+{
+    "testimonials": [
+        {
+        "id": 1,
+        "name": "John Doe",
+        "role": "CEO, Example Corp",
+        "image": "/john.jpg",
+        "testimonial": "Gbolahan's design work transformed our brand identity and significantly improved our user engagement."
+        },
+        {
+        "id": 2,
+        "name": "Jane Smith",
+        "role": "CTO, Tech Innovations",
+        "image": "/jane.jpg",
+        "testimonial": "The mobile app developed by Gbolahan exceeded our expectations in both functionality and design."
+        }
+    ]
+}

@@ -1,0 +1,66 @@
+[
+    {
+        "id": 1,
+        "title": "Document Management System",
+        "description": "The objective of this UX design project is to create an intuitive and efficient Document Management System (DMS) tailored for businesses seeking to streamline their document handling processes. The project aims to design a user-friendly interface that allows for easy document storage, retrieval, sharing, and collaboration. Key features will include advanced search capabilities, role-based access controls, version tracking, and seamless integration with existing enterprise software. By focusing on user needs and pain points, the design will enhance productivity, ensure data security, and simplify document management tasks, ultimately improving overall organizational efficiency.",
+        "images": [
+            {
+                "src": "/document-management-system.jpg",
+                "alt": "Document Management System"
+            },
+            {
+                "src": "/image1.jpg",
+                "alt": "Image 1"
+            },
+            {
+                "src": "/image2.jpg",
+                "alt": "Image 2"
+            },
+            {
+                "src": "/image3.jpg",
+                "alt": "Image 3"
+            }
+        ],
+        "link": "https://www.figma.com/file/xyz123/Document-Management-System"
+    },
+    {
+        "id": 2,
+        "title": "Project Two",
+        "description": "Description for project two.",
+        "images": [
+            {
+                "src": "/image4.jpg",
+                "alt": "Image 4"
+            },
+            {
+                "src": "/image5.jpg",
+                "alt": "Image 5"
+            },
+            {
+                "src": "/image6.jpg",
+                "alt": "Image 6"
+            }
+        ],
+        "link": "https://www.figma.com/file/xyz123/Project-Two"
+    },
+    {
+        "id": 3,
+        "title": "Project Three",
+        "description": "Description for project three.",
+        "images": [
+            {
+                "src": "/image7.jpg",
+                "alt": "Image 7"
+            },
+            {
+                "src": "/image8.jpg",
+                "alt": "Image 8"
+            },
+            {
+                "src": "/image9.jpg",
+                "alt": "Image 9"
+            }
+        ],
+        "link": "https://www.figma.com/file/xyz123/Project-Three"
+    }
+]
